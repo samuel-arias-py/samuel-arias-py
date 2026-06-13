@@ -4,7 +4,7 @@
 
 **Full Stack Developer · AI-Augmented Engineering · Bogotá, Colombia 🇨🇴**
 
-[![Portfolio](https://img.shields.io/badge/luxentium.top-000000?style=flat-square&logo=vercel&logoColor=white)](https://luxentium.top)
+[![Portfolio](https://img.shields.io/badge/luxentium.top-000000?style=flat-square&logo=vercel&logoColor=white)](https://luxentium.top/portafolio)
 [![recedu.co](https://img.shields.io/badge/recedu.co-0A66C2?style=flat-square&logo=globe&logoColor=white)](https://recedu.co)
 [![YouTube](https://img.shields.io/badge/elbuensam1-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@elbuensam1)
 
@@ -14,7 +14,7 @@
 
 ## About
 
-I build production-grade web applications with a focus on clean architecture and real-world impact. Currently developing **Luxentium** — a SaaS platform for construction project management — and **Recedu**, an educational tech product. I integrate AI throughout my workflow: from accelerating development cycles to building AI-powered features directly into products.
+I build production-grade web applications with a focus on clean architecture and real-world impact. Currently developing **Luxentium** — a frelance startup — and **Recedu**, an educational tech product. I integrate AI throughout my workflow: from accelerating development cycles to building AI-powered features directly into products.
 
 ---
 
@@ -91,8 +91,9 @@ I work with AI as a core engineering tool, not just a productivity shortcut.
 
 ## 📫 Contact
 
-- 🌐 [luxentium.top](https://luxentium.top) · [recedu.co](https://recedu.co)
-- 🎮 Content creator: **elbuensam1** on YouTube · Twitch · TikTok · Instagram
+- You can contact via number
+- +57 3206609029
+- samuel@luxentium.top
 
 ---
 
